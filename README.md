@@ -1,16 +1,23 @@
 # AetherVR
 
+> [!IMPORTANT]
+> PLEASE NOTE: AetherVR is not being developed anymore. The hand
+> tracking never got good enough to properly interact with VR apps because a
+> single camera image just doesn't provide enough information for tracking a
+> user in 3D. People were primarily interested in using this tool to play games,
+> which isn't possible to do comfortably in its current state. For VR
+> developers: Meta's XR simulator now supports [tracking your hands using your
+> webcam](https://developers.meta.com/vr/documentation/unity/xrsim-camera-tracking/),
+> though I haven't tried this feature myself. I'm also sure someone could
+> one-shot a tool like AetherVR in half an hour using the latest coding agents,
+> which might be useful if you have a specific use case in mind.
+
 AetherVR is a tool to run VR games/applications on PC without a VR headset. The
 system tracks your head and hands using nothing but a webcam and translates the
 results into virtual headset and controller inputs that are passed on to VR
 applications. This is done using a custom OpenXR runtime that tricks
 applications into thinking they are connected to actual VR hardware.
 For more information, see [this demo video](https://www.youtube.com/watch?v=KR2vqmxGAEE).
-
-> [!CAUTION]
-> PLEASE NOTE: This is just a proof of concept and not a replacement
-> for a real VR headset. The hand tracking is very janky and aiming at things or
-> grabbing them is still pretty hard. Don't use this to play actual VR games.
 
 <p align="center">
     <img src="https://marinohimself.ch/aethervr/screenshot.png" alt="AetherVR Screenshot">
